@@ -24,3 +24,4 @@ if __name__ == "__main__":
     
     first_10 = [fib_memo(i) for i in range(10)]
     print(f"First 10 Fibonacci numbers: {first_10}")
+    print()
